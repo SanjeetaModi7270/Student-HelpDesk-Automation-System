@@ -150,10 +150,6 @@ version.
 -   Add dashboards and reports for helpdesk activity.
 -   Integrate additional university systems and communication channels.
 
-## Contributors
-
-Add the names of all project team members here.
-
 ## License
 
 This project is developed for educational purposes. Add a suitable
